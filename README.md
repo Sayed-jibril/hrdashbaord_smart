@@ -21,7 +21,7 @@
 ### Architecture
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="HR Analytics Dashboard Architecture" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="HR Analytics Dashboard Architecture" width="100%" />
 </div>
 
 ---
