@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="HR Analytics Dashboard Smart Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .ttl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; font-size: 18px; fill: #f8fafc; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #94a3b8; }
+    .step { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.8px; }
+    .head { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 12.5px; fill: #f1f5f9; }
+    .det { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #94a3b8; }
+    @keyframes dash { 0% { stroke-dashoffset: 28; } 100% { stroke-dashoffset: 0; } }
+    .flow { animation: dash 1.6s linear infinite; }
+  </style>
+  <rect width="900" height="200" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="900" height="4" rx="2" fill="url(#top)"/>
+  <text x="24" y="34" class="ttl">HR Analytics Dashboard Smart</text>
+  <text x="24" y="54" class="sub">MULTI-SHEET XLSX PROCESSING, KPI VISUALIZATION & SMARTBOT LLM Q&A</text>
+  <line x1="225.5" y1="126.0" x2="239.5" y2="126.0" stroke="#6366f1" stroke-width="2" stroke-dasharray="4 3" class="flow"/><line x1="443.0" y1="126.0" x2="457.0" y2="126.0" stroke="#6366f1" stroke-width="2" stroke-dasharray="4 3" class="flow"/><line x1="660.5" y1="126.0" x2="674.5" y2="126.0" stroke="#6366f1" stroke-width="2" stroke-dasharray="4 3" class="flow"/>
+  <g transform="translate(24.0, 74)"><rect width="199.5" height="104" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/><rect width="199.5" height="3.5" rx="2" fill="#38bdf8"/><text x="99.8" y="26" text-anchor="middle" class="step" fill="#38bdf8">01 // DATA INPUT</text><text x="99.8" y="52" text-anchor="middle" class="head">Excel / XLSX Sheets</text><text x="99.8" y="76" text-anchor="middle" class="det">DATA.xlsx Multi-Sheet</text></g><g transform="translate(241.5, 74)"><rect width="199.5" height="104" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/><rect width="199.5" height="3.5" rx="2" fill="#6366f1"/><text x="99.8" y="26" text-anchor="middle" class="step" fill="#6366f1">02 // ANALYTICS</text><text x="99.8" y="52" text-anchor="middle" class="head">Flask & Pandas</text><text x="99.8" y="76" text-anchor="middle" class="det">app.py Data Engine</text></g><g transform="translate(459.0, 74)"><rect width="199.5" height="104" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/><rect width="199.5" height="3.5" rx="2" fill="#8b5cf6"/><text x="99.8" y="26" text-anchor="middle" class="step" fill="#8b5cf6">03 // DASHBOARD</text><text x="99.8" y="52" text-anchor="middle" class="head">Interactive Filters</text><text x="99.8" y="76" text-anchor="middle" class="det">index.html & script.js</text></g><g transform="translate(676.5, 74)"><rect width="199.5" height="104" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/><rect width="199.5" height="3.5" rx="2" fill="#10b981"/><text x="99.8" y="26" text-anchor="middle" class="step" fill="#10b981">04 // SMARTBOT</text><text x="99.8" y="52" text-anchor="middle" class="head">OpenAI Q&A Engine</text><text x="99.8" y="76" text-anchor="middle" class="det">CHATBOT.PY & RUN_CHATBOT.PY</text></g>
+</svg>
